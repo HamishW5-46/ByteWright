@@ -1,0 +1,68 @@
+.workspace-nav {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+.workspace-nav-inner {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 8px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.workspace-link {
+  background: transparent;
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  font-size: .9rem;
+  font-weight: 600;
+}
+.workspace-link:hover { background: var(--surface-hover); }
+.workspace-link[aria-pressed="true"],
+.tool-workspace button[aria-pressed="true"] {
+  color: var(--text);
+  background: var(--surface-hover);
+  border-color: var(--accent);
+}
+.pipeline-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, .8fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.tool-workspace .editor-header {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.tool-workspace .editor-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tool-workspace .editor-title { font-size: .9rem; font-weight: 600; }
+.recipe-controls { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+.recipe-list { padding-left: 24px; margin: 0; }
+.recipe-list:empty { display: none; }
+.recipe-step { padding: 12px 0; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+.recipe-step > span { font-size: .9rem; font-weight: 550; }
+.step-actions { display: flex; gap: 6px; margin-top: 8px; }
+.step-actions .button { min-width: 36px; padding: 4px; }
+.run-button { margin-top: 4px; min-height: 44px; }
+.tool-muted { font-size: .85rem; color: var(--text-muted); }
+.tool-empty { padding: 40px 24px; border: 1px dashed var(--border); border-radius: var(--radius-md); text-align: center; color: var(--text-muted); }
+.metadata-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 20px; padding: 20px; margin: 0; }
+.metadata-grid dt { font-size: .8rem; color: var(--text-muted); }
+.metadata-grid dd { font-weight: 600; margin: 4px 0 0; overflow-wrap: anywhere; }
+.inspection-note { margin: 0; padding: 0 20px 16px; font-size: .85rem; color: var(--text-muted); }
+.inspection-output { margin: 0; padding: 20px; min-height: 240px; max-height: 55vh; overflow: auto; font-family: var(--font-mono); font-size: .9rem; line-height: 1.65; }
+@media (max-width: 1100px) {
+  .pipeline-layout { grid-template-columns: minmax(0, 1fr); }
+  .tool-workspace textarea { min-height: 240px; }
+}
+@media (max-width: 768px) {
+  .workspace-nav-inner { padding: 8px 16px; }
+  .workspace-link { padding: 10px; }
+}
