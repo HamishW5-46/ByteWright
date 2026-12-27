@@ -1,0 +1,16 @@
+.archive-filename { overflow-wrap: anywhere; min-width: 0; }
+.archive-controls { gap: 16px; flex-wrap: wrap; align-items: end; }
+.archive-controls .field { flex: 1; min-width: min(240px, 100%); }
+.archive-controls input[type="search"] {
+  width: 100%; padding: 10px 12px; min-height: 42px;
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  color: var(--text); background: var(--surface);
+}
+.archive-checkbox { display: flex; align-items: center; gap: 8px; min-height: 42px; font-size: .9rem; }
+.archive-table-wrap { max-width: 100%; overflow: auto; max-height: 60vh; }
+.archive-table { border-collapse: collapse; width: 100%; text-align: left; font-size: .85rem; }
+.archive-table th { position: sticky; top: 0; background: var(--surface-alt); z-index: 1; font-weight: 600; }
+.archive-table th, .archive-table td { border-bottom: 1px solid var(--border); padding: 12px 16px; vertical-align: top; }
+.archive-table td:first-child { font-family: var(--font-mono); min-width: 220px; max-width: 540px; overflow-wrap: anywhere; }
+.archive-table td:nth-child(2), .archive-table td:nth-child(3), .archive-table td:nth-child(4) { white-space: nowrap; }
+.archive-pagination { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
