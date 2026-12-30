@@ -9,8 +9,15 @@ lerna-debug.log*
 
 node_modules
 dist
+coverage
 dist-ssr
 *.local
+
+# Rust build artefacts
+/src-tauri/target/
+
+# Tauri generated schemas
+/src-tauri/gen/schemas/
 
 # Editor directories and files
 .vscode/*
