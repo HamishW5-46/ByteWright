@@ -163,7 +163,7 @@ export default function Converter() {
       {/* Application header */}
       <header className="app-header">
         <div>
-          <h1>Codec Toolbox</h1>
+          <h1>ByteWright</h1>
           <p>Data encoding and decoding</p>
         </div>
 
